@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatAtlas — China in Numbers</title>
+<meta name="description" content="StatAtlas: China's national statistics for 2024 — GDP, population, regions and world comparison, every figure with its source and year.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23c8401f'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='bold'%3E%E7%BB%9F%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark">统</span>
+      <span class="brand-text">StatAtlas<em>China in Numbers</em></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a class="nav-link" href="#/">Overview</a>
+      <a class="nav-link" href="#/economy">Economy</a>
+      <a class="nav-link" href="#/people">People</a>
+      <a class="nav-link" href="#/regions">Regions</a>
+      <a class="nav-link" href="#/compare">Compare</a>
+      <a class="nav-link" href="#/methods">Sources &amp; methods</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="app"></main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <p><strong>StatAtlas — China in Numbers.</strong> Reference year 2024. National figures from the
+    National Bureau of Statistics' Statistical Communiqué on 2024 (28 Feb 2025); world comparison
+    from the World Bank's World Development Indicators.</p>
+    <p class="foot-nav">
+      <a href="#/">Overview</a> · <a href="#/economy">Economy</a> · <a href="#/people">People</a> ·
+      <a href="#/regions">Regions</a> · <a href="#/compare">Compare</a> · <a href="#/methods">Sources &amp; methods</a>
+    </p>
+  </div>
+</footer>
+
+<div id="tooltip" class="tooltip" role="status"></div>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
